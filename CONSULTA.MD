@@ -7,7 +7,18 @@
 * **1.1.** ¿Qué es un **Framework de CSS**? Explícalo con una analogía del mundo real que no sea de programación (por ejemplo, un kit de bloques de construcción, una plantilla para dibujar, etc.) para facilitar su comprensión.
 * **1.2.** ¿Qué problemas principales vienen a solucionar los frameworks de CSS en el desarrollo web? Menciona y explica al menos dos ventajas clave de utilizarlos.
 
-**[ESPACIO PARA TU RESPUESTA 1]**
+1.1. Un Framework de CSS es una colección de herramientas, reglas y componentes predefinidos que facilitan el diseño y maquetación de páginas web sin tener que escribir todo el CSS desde cero. 
+
+Analogía: Es como un kit de bloques de construcción LEGO: cada bloque (botones, menús, grids, etc.) ya está diseñado para encajar perfectamente con los demás, permitiéndote construir rápidamente una estructura sin tener que fabricar los ladrillos tú mismo.
+
+1.2. Problemas que solucionan y ventajas clave:
+- Los frameworks de CSS resuelven problemas comunes como:
+- Inconsistencia visual entre diferentes partes de un sitio.
+- Lentitud en el desarrollo, al tener que escribir estilos repetitivos.
+
+Ventajas:
+- Ahorro de tiempo: ya incluyen estilos y componentes listos para usar (botones, formularios, menús, etc.).
+- Diseño consistente y responsivo: garantizan que la apariencia sea coherente y se adapte a diferentes tamaños de pantalla fácilmente.
 
 ---
 
