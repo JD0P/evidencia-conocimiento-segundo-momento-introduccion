@@ -95,7 +95,50 @@ Desventajas:
 * **4.2.** ¿Qué problema clave viene a solucionar BEM en el desarrollo con CSS puro? ¿Cómo ayuda a prevenir colisiones de estilos y a hacer el código más mantenible?
 * **4.3.** Muestra un ejemplo de código HTML y CSS para un componente de "tarjeta de producto" (`product-card`) utilizando la sintaxis BEM. El bloque debe tener elementos como un título, una imagen y un botón, y el botón debe tener un modificador para un estado primario (ej. `product-card__button--primary`).
 
-**[ESPACIO PARA TU RESPUESTA 4]**
+4.1. Qué es BEM y sus partes:
+BEM (Block, Element, Modifier) es una metodología para escribir CSS modular, escalable y fácil de mantener.
+Block (Bloque): el componente independiente (ej. product-card).
+Element (Elemento): parte interna del bloque que cumple una función específica (ej. product-card__title).
+Modifier (Modificador): una variación o estado del bloque o elemento (ej. product-card__button--primary).
+
+4.2. Problema que soluciona:
+BEM evita colisiones de estilos (cuando dos clases afectan el mismo elemento sin querer) y mejora la mantenibilidad del código, ya que cada componente tiene nombres únicos y predecibles.
+
+4.3. Ejemplo HTML + CSS:
+
+<div class="product-card">
+  <img class="product-card__image" src="imagen.jpg" alt="Producto">
+  <h2 class="product-card__title">Camiseta Deportiva</h2>
+  <button class="product-card__button product-card__button--primary">Comprar</button>
+</div>
+
+.product-card {
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.product-card__image {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.product-card__title {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+.product-card__button {
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+.product-card__button--primary {
+  background-color: #007bff;
+  color: white;
+}
 
 ---
 
@@ -105,7 +148,33 @@ Desventajas:
 * **5.2.** Investiga sobre la **especificidad de CSS**. ¿Qué es y cómo puede generar conflictos al intentar sobreescribir un estilo de un framework? ¿Qué regla de estilo es más específica: la de una clase del framework (ej. `.btn-primary`) o una regla que tú escribas en tu CSS (ej. `#mi-boton-especial`)?
 * **5.3.** ¿Es técnicamente posible y/o recomendable usar Bootstrap, Tailwind CSS y una hoja de estilos propia en un mismo proyecto? Argumenta sobre los posibles conflictos (ej. reseteo de estilos, colisión de nombres de clases) y problemas de rendimiento que esto podría causar.
 
-**[ESPACIO PARA TU RESPUESTA 5]**
+5.1. Uso conjunto de CSS puro y frameworks:
+Sí, es posible combinar CSS personalizado con un framework.
+El orden correcto de carga debe ser:
+- Framework CSS (Bootstrap, Tailwind, etc.)
+- Tu hoja de estilos personalizada
+
+Así, tus reglas pueden sobrescribir las del framework cuando sea necesario.
+
+5.2. Especificidad y conflictos:
+
+La especificidad en CSS determina qué regla tiene prioridad.
+Por ejemplo:
+
+Una regla con un ID (#) tiene más peso que una clase (.).
+
+Entre .btn-primary (clase del framework) y #mi-boton-especial, gana la del ID, porque los selectores de ID son más específicos.
+
+5.3. Usar Bootstrap, Tailwind y CSS propio a la vez:
+
+Técnicamente es posible, pero no recomendable.
+
+Conflictos:
+- Reseteo de estilos entre frameworks.
+- Colisión de nombres de clases (ambos usan .container, .btn, etc.).
+- Aumento del peso del CSS, afectando el rendimiento.
+
+Solo debería hacerse con una configuración muy controlada.
 
 ---
 
