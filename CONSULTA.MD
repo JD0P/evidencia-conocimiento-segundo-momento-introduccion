@@ -28,7 +28,29 @@ Ventajas:
 * **2.2.** Investiga en la documentación de Bootstrap y crea una lista con **10 clases** fundamentales. Incluye el nombre de la clase y una breve definición de lo que hace. (Ej: `.container` - Centra y ajusta el ancho del contenido). Procura que la lista incluya clases de layout (grid), componentes y utilidades.
 * **2.3.** Basado en tu investigación, menciona dos **ventajas** y dos **desventajas** claras de usar Bootstrap en un proyecto.
 
-**[ESPACIO PARA TU RESPUESTA 2]**
+2.1. Filosofía principal: La filosofía de Bootstrap se centra en el enfoque “component-based” (basado en componentes), lo que significa que el framework proporciona piezas reutilizables de interfaz (botones, modales, barras de navegación, tarjetas, etc.) que se combinan como bloques de construcción para crear rápidamente interfaces limpias y coherentes.
+
+2.2. 10 clases fundamentales de Bootstrap:
+
+.container: Centra y limita el ancho del contenido.
+.row: Crea una fila del sistema de grid (rejilla).
+.col: Define columnas dentro de una fila.
+.btn: Aplica estilo base de botón.
+.btn-primary: Botón principal con color destacado.
+.text-center: Centra el texto horizontalmente.
+.d-flex: Aplica display: flex; a un elemento.
+.justify-content-center: Centra elementos dentro de un contenedor flex.
+.card	Crea un contenedor visual con sombra y borde.
+.navbar	Aplica estilos a una barra de navegación superior.
+
+2.3. Ventajas y desventajas de usar Bootstrap:
+Ventajas:
+- Desarrollo rápido gracias a los componentes listos.
+- Diseño responsive sin esfuerzo.
+
+Desventajas:
+- Los sitios pueden verse “genéricos” si no se personaliza el estilo.
+- Puede incluir más código del necesario, afectando el rendimiento.
 
 ---
 
@@ -38,7 +60,32 @@ Ventajas:
 * **3.2.** Investiga en la documentación de Tailwind y crea una lista con **10 clases** de utilidad. Incluye el nombre de la clase y el estilo CSS que aplica. (Ej: `.text-center` - Aplica `text-align: center;`). Procura que la lista incluya clases para manejo de colores, espaciado, tipografía y flexbox.
 * **3.3.** Basado en tu investigación, menciona dos **ventajas** y dos **desventajas** claras de usar Tailwind CSS en un proyecto.
 
-**[ESPACIO PARA TU RESPUESTA 3]**
+3.1. Filosofía “Utility-First”: Tailwind CSS se basa en el enfoque “Utility-First”, donde en lugar de usar componentes predefinidos, se utilizan clases pequeñas y específicas (como bg-blue-500 o p-4) para aplicar estilos directamente en el HTML.
+A diferencia de Bootstrap, no se depende de estructuras fijas, sino que se construye el diseño desde cero con clases utilitarias.
+
+3.2. 10 clases de utilidad de Tailwind CSS:
+
+Clase
+.text-center: text-align: center;
+.bg-blue-500: background-color: #3B82F6;
+.text-white: color: white;
+.p-4: padding: 1rem;
+.m-2: margin: 0.5rem;
+.font-bold: font-weight: 700;
+.flex: display: flex;
+.justify-between: justify-content: space-between;
+.items-center: align-items: center;
+.rounded-lg: border-radius: 0.5rem;
+
+3.3. Ventajas y desventajas de Tailwind CSS:
+
+Ventajas:
+- Alta personalización sin necesidad de sobrescribir estilos.
+- Menor dependencia de clases genéricas o componentes prediseñados.
+
+Desventajas:
+- El HTML puede volverse extenso y difícil de leer por tantas clases.
+- Requiere configuración inicial (build con PostCSS o CLI) para funcionar eficientemente.
 
 ---
 
